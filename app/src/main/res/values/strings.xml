@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Собери мишени</string>
+    <string name="score">Счёт: %1\$d / %2\$d</string>
+    <string name="tilt">Наклоняй телефон, чтобы собрать зелёные мишени</string>
+    <string name="touch">Нет акселерометра: коснись поля, чтобы направить шарик</string>
+    <string name="win">ПОБЕДА! 🎉</string>
+    <string name="again">Коснись поля, чтобы сыграть ещё раз</string>
+    <string name="field">Поле игры «Собери мишени»</string>
+</resources>
